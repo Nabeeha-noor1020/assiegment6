@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Review Form</title>
+</head>
+<body>
+
+    <h1>Review Form</h1>
+
+    <form method="POST" action="#">
+
+        <fieldset>
+            <legend>Account Details</legend>
+
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" placeholder="Enter username"><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter password"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="firstname" placeholder="First name"><br><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lastname" placeholder="Last name"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Review Section</legend>
+
+            <label for="rating">Rating:</label><br>
+            <select id="rating" name="rating">
+                <option value="">-- Select Rating --</option>
+                <option value="excellent">Excellent</option>
+                <option value="good">Good</option>
+                <option value="average">Average</option>
+                <option value="poor">Poor</option>
+            </select><br><br>
+
+            <label for="comments">Comments / Feedback:</label><br>
+            <textarea id="comments" name="comments" rows="5" cols="30" placeholder="Write your feedback here"></textarea><br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Review">
+
+    </form>
+
+</body>
+</html>
